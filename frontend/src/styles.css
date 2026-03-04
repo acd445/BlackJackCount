@@ -40,12 +40,59 @@ body {
   margin: 0 auto;
 }
 
+.site-header {
+  margin-bottom: 0.75rem;
+}
+
+.site-header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.6rem;
+  align-items: center;
+  padding: 0.65rem 0.85rem;
+  border-radius: 14px;
+  border: 1px solid rgba(223, 207, 170, 0.35);
+  background: rgba(19, 26, 30, 0.7);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+}
+
+.brand-link {
+  color: #f9efda;
+  background: transparent;
+  font-size: 1rem;
+  letter-spacing: 0.03em;
+  padding: 0.3rem 0.45rem;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.site-nav-link {
+  border: 1px solid rgba(224, 206, 167, 0.35);
+  border-radius: 999px;
+  padding: 0.4rem 0.74rem;
+  background: rgba(255, 255, 255, 0.06);
+  color: #f3e8cd;
+  font-size: 0.84rem;
+}
+
+.site-nav-link.active {
+  background: rgba(190, 139, 67, 0.92);
+  color: #24180b;
+  border-color: rgba(255, 228, 173, 0.55);
+}
+
 .panel {
   border-radius: 24px;
   border: 1px solid rgba(223, 207, 170, 0.45);
   box-shadow:
     0 24px 56px rgba(0, 0, 0, 0.45),
     inset 0 1px 0 rgba(255, 244, 220, 0.4);
+  margin-bottom: 0.85rem;
 }
 
 h1,
@@ -164,6 +211,54 @@ button:disabled {
   padding: 1rem;
   background: linear-gradient(180deg, #253038 0%, #1b2329 100%);
   color: #f3ebdd;
+}
+
+.info-page {
+  padding: 1.05rem;
+  background:
+    linear-gradient(135deg, rgba(255, 241, 214, 0.84), rgba(221, 203, 167, 0.9)),
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.06) 0,
+      rgba(255, 255, 255, 0.06) 8px,
+      rgba(0, 0, 0, 0.03) 8px,
+      rgba(0, 0, 0, 0.03) 16px
+    );
+}
+
+.info-page h1 {
+  margin-bottom: 0.45rem;
+}
+
+.info-intro {
+  margin-bottom: 0.8rem;
+  color: #312d26;
+}
+
+.info-sections {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.info-section {
+  border-radius: 12px;
+  border: 1px solid rgba(75, 59, 30, 0.16);
+  background: rgba(255, 250, 240, 0.62);
+  padding: 0.75rem;
+}
+
+.info-section h2 {
+  margin-bottom: 0.42rem;
+  font-size: 1.03rem;
+}
+
+.info-section p {
+  margin-bottom: 0.48rem;
+  color: #27241e;
+}
+
+.info-section p:last-child {
+  margin-bottom: 0;
 }
 
 .top-line {
@@ -548,6 +643,36 @@ button:disabled {
   color: #ffd0d0;
 }
 
+.site-footer {
+  border-radius: 14px;
+  border: 1px solid rgba(223, 207, 170, 0.25);
+  background: rgba(18, 24, 28, 0.68);
+  color: #f4e7ca;
+  padding: 0.74rem 0.82rem;
+}
+
+.site-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.site-footer-links button {
+  border-radius: 999px;
+  border: 1px solid rgba(230, 209, 163, 0.24);
+  background: rgba(255, 255, 255, 0.05);
+  color: #f2e3be;
+  font-size: 0.77rem;
+  padding: 0.32rem 0.65rem;
+}
+
+.site-footer-note {
+  margin: 0;
+  font-size: 0.75rem;
+  color: rgba(249, 231, 193, 0.78);
+}
+
 @keyframes deal-in {
   from {
     opacity: 0;
@@ -567,6 +692,14 @@ button:disabled {
   .casino-stage,
   .lobby {
     padding: 0.9rem;
+  }
+
+  .site-header-inner {
+    padding: 0.6rem;
+  }
+
+  .brand-link {
+    font-size: 0.9rem;
   }
 
   .table {
